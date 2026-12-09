@@ -1,0 +1,46 @@
+# C build artifacts
+build/
+*.o
+*.out
+*.so
+*.a
+core
+core.*
+
+# Python artifacts
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Development environments
+.vscode/
+.idea/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+config.local.yaml
+
+# Network captures
+*.pcap
+*.pcapng
+
+# Virtual machine files
+*.vdi
+*.vmdk
+*.vbox
+
+# Generated logs and temporary files
+logs/
+tmp/
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
