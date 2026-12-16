@@ -1,4 +1,4 @@
-# feedguard
+# FeedGuard
 FeedGuard is a Python project for studying how packet loss and network delays affect market data delivery between an exchange and a trading system.
 
 ## Current Features
